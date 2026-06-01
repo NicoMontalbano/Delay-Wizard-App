@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/nicolomontalbano/Downloads/delay-calc-pwa/**)",
+      "Read(//Users/nicolomontalbano/Downloads/delay-calc-pwa/public/**)"
+    ]
+  }
+}
